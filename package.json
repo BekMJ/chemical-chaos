@@ -1,0 +1,30 @@
+{
+  "name": "chemical-chaos",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "vitest run",
+    "assets": "node scripts/slice-sprites.mjs"
+  },
+  "dependencies": {
+    "@fontsource/black-ops-one": "^5.2.8",
+    "@fontsource/changa": "^5.2.8",
+    "@vitejs/plugin-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "latest",
+    "@testing-library/react": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "jsdom": "latest",
+    "sharp": "latest",
+    "vitest": "latest"
+  }
+}
